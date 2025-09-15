@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Serenity - Mental Health Support</title>
+    <link rel="stylesheet" href="styles.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <div class="chatbot-container">
+        <div class="chat-header">
+            <div class="status-indicator"></div>
+            <h1>EmotionGPT</h1>
+            <p>Your compassionate AI companion for mental wellness</p>
+        </div>
+
+        <div class="disclaimer">
+            This is a supportive AI companion designed to provide emotional support and resources. For urgent mental health concerns, please contact a professional or crisis helpline immediately.
+        </div>
+
+        <div class="chat-messages" id="chatMessages">
+            <div class="message bot-message">
+                Hello, I'm EmotionGPT 🌟 I'm here to create a safe, judgment-free space where you can share your thoughts and feelings. Every conversation is confidential, and I'm here to listen with empathy and understanding. How are you feeling today?
+                <div class="quick-options">
+                    <button class="quick-option" onclick="sendQuickMessage('I\'m feeling anxious')">I'm feeling anxious</button>
+                    <button class="quick-option" onclick="sendQuickMessage('I\'m feeling sad')">I'm feeling sad</button>
+                    <button class="quick-option" onclick="sendQuickMessage('I need someone to talk to')">Need to talk</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="chat-input-container">
+            <form class="chat-input-form" id="chatForm">
+                <input 
+                    type="text" 
+                    class="chat-input" 
+                    id="chatInput" 
+                    placeholder="Share what's on your mind, I'm here to listen..."
+                    autocomplete="off"
+                >
+                <button type="submit" class="send-button" id="sendButton">
+                    →
+                </button>
+            </form>
+        </div>
+    </div>
+
+</body>
+</html>
